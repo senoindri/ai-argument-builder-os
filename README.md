@@ -30,9 +30,9 @@ A web app that generates structured arguments FOR and AGAINST any topic using a 
 
 ## Demo
 
-![Homepage](assets/1_argument_home.JPEG)
-![Topic](assets/2_argument_topic.JPEG)
-![Output](assets/3_argument_answer.JPEG)
+![Homepage](assets/1_argument_home.jpeg)
+![Topic](assets/2_argument_topic.jpeg)
+![Output](assets/3_argument_answer.jpeg)
 
 ## 💡 Future Improvements
 - Rebuttal generator
