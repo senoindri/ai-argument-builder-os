@@ -28,6 +28,12 @@ A web app that generates structured arguments FOR and AGAINST any topic using a 
 5. Open:
    http://localhost:5000
 
+## Demo
+
+![Homepage](assets/1_argument_home.JPEG)
+![Topic](assets/2_argument_topic.JPEG)
+![Output](assets/3_argument_answer.JPEG)
+
 ## 💡 Future Improvements
 - Rebuttal generator
 - Save arguments
